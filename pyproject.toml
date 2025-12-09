@@ -1,0 +1,17 @@
+[project]
+name = "pymc"
+version = "0.1.0"
+description = ""
+readme = "README.md"
+authors = [
+    { name = "voyager-2021", email = "voyager-2019@outlook.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+pymc = "pymc:main"
+
+[build-system]
+requires = ["uv_build>=0.9.10,<0.10.0"]
+build-backend = "uv_build"
